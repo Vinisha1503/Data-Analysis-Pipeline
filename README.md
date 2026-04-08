@@ -1,4 +1,4 @@
-# Data-Analysis-Pipeline
+# Data Analysis Pipeline
 Modular Python pipeline for automated data analysis, visualisation, machine learning, and HTML report generation.
 
 <img width="1195" height="742" alt="image" src="https://github.com/user-attachments/assets/52dec25a-34ad-4fae-970e-3b8b7691f0fa" />
