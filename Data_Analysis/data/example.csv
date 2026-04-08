@@ -1,0 +1,11 @@
+sample_id,group,age,gene_A_expression,gene_B_expression,brain_region,diagnosis_score
+S001,control,22,5.1,3.2,hippocampus,0.12
+S002,control,25,4.9,3.5,hippocampus,0.15
+S003,control,24,5.0,3.1,frontal_cortex,0.10
+S004,disease,23,6.8,4.9,hippocampus,0.62
+S005,disease,27,7.1,5.2,frontal_cortex,0.71
+S006,disease,26,6.5,4.7,temporal_lobe,0.58
+S007,control,29,5.3,,temporal_lobe,0.14
+S008,disease,31,7.4,5.5,hippocampus,0.80
+S009,control,21,4.8,3.0,frontal_cortex,0.09
+S010,disease,28,6.9,5.1,,0.65
